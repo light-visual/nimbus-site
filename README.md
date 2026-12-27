@@ -19,10 +19,10 @@
 
 | Файл | Размер | SHA256 |
 | --- | --- | --- |
-| [Установщик](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-Setup-1.3.27.exe) | 92,3 МБ | `1FFD6114387473DAA18855D3288B842929A2A3975C10B3996EF480BA1C177CD9` |
-| [Portable ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-1.3.27-win32-x64.zip) | 124,4 МБ | `414555400DFA1B578CC94114D692DED9587B91F0BC350EA294A7CF56FF745F03` |
-| [Установщик ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-Setup-1.3.27.zip) | 92,3 МБ | `CD1C97C3DE8AA02B342B35903EF36757AA4C9681C3085C007FC1124F9834C5DA` |
-| [Клиент 2.0.24](downloads/light-visual-1.21.11-2.0.24.jar) | 1,6 МБ | `0928CA543CE0463B88C8FA741A83D9E9C510BCA768C64B3D249B9C2A9A8C70BD` |
+| [Установщик](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-Setup-1.3.27.exe) | 92,3 МБ | `27C69E2FB0BDC7E8B24E1B9B5D52BE6B1E4E6D90B1FF89B07056E359F1B9392E` |
+| [Portable ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-1.3.27-win32-x64.zip) | 124,4 МБ | `956A5673FAB6F054DA52F13E390F1CED6ADA0EE84FC7B5F2C0C29A0BFC4A9B19` |
+| [Установщик ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-Setup-1.3.27.zip) | 92,3 МБ | `96EE1DF14DEF92B6ACDC4FFF45E538FD786F581178B434C6B811496721F69943` |
+| [Клиент 2.0.24](downloads/light-visual-1.21.11-2.0.24.jar) | 1,6 МБ | `AB0E739DC4A6AA814F5D66E60936EE7E838FD3DE16457AAB49B3C9B02F496AF1` |
 
 Все суммы также лежат в [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
 
