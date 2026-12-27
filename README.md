@@ -1,6 +1,6 @@
 # Light Visual
 
-Лаунчер и клиент для Minecraft 1.21.11 на Fabric: аккаунт с любого ПК, каталог Modrinth, скины, друзья и голосовые звонки, HUD, 31 модуль, View Model и фиолетовое облачное небо.
+Лаунчер и клиент для Minecraft 1.21.11 на Fabric: аккаунт с любого ПК, каталог Modrinth, скины, друзья и голосовые звонки, HUD в стиле HappyVisual, меню на Right Shift как в HappyVisual, 118 модулей, View Model и фиолетовое облачное небо.
 
 - Сайт: https://light-visual.github.io/nimbus-site/
 - Скачать: https://github.com/light-visual/nimbus-site/releases/latest
@@ -11,18 +11,18 @@
 - **Аккаунт** — вход с любого ПК, UUID, смена сервера аккаунтов.
 - **Скины** — 8 встроенных вариантов и свой PNG 64×64, модели Classic и Slim. Скин применяется в игре без перезапуска и синхронизируется с друзьями.
 - **Друзья** — поиск по нику, заявки, чат с непрочитанными, статус «в сети» и голосовые WebRTC-звонки прямо из лаунчера.
-- **Клиент** — меню на Right Shift, HUD «Премиум», 31 модуль, View Model, фиолетовое облачное небо, ванильный шрифт Minecraft, изумрудная плетёная шляпа.
+- **Клиент** — меню на Right Shift, HUD «Премиум» и Happy-HUD (броня, эффекты, остров, скорборд), 118 модулей, Target HUD с лицом цели, View Model, фиолетовое облачное небо, ванильный шрифт Minecraft, изумрудная плетёная шляпа.
 - **Modrinth** — каталог модов, ресурспаков и шейдеров с установкой в один клик.
 - **Сборка** — автоматическая установка Minecraft и Fabric, выбор версии и папок модов.
 
-## Загрузки 1.3.26
+## Загрузки 1.3.27
 
 | Файл | Размер | SHA256 |
 | --- | --- | --- |
-| [Установщик](https://github.com/light-visual/nimbus-site/releases/download/v1.3.26/LightVisualLauncher-Setup-1.3.26.exe) | 91,0 МБ | `1F17BF1575D3FF9DD08066F2ACEE0F5C6D7F4738B76F4FC8EBC8E288E3935219` |
-| [Portable ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.26/LightVisualLauncher-1.3.26-win32-x64.zip) | 123,2 МБ | `14A95C5E8AAF1F66FBAA5790C614E778ED63E7E87A07C789E1FD6C3631C4D572` |
-| [Установщик ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.26/LightVisualLauncher-Setup-1.3.26.zip) | 91,0 МБ | `415D236877A74EE78E1DBEE284315BC1E22A4D91B3B47A413624467BD791C2F8` |
-| [Клиент 2.0.23](downloads/light-visual-1.21.11-2.0.23.jar) | 365 КБ | `12A59B0EFA004385CA5008E448E5D157B9CF9CA000FF079EE6570B2E214E9BE6` |
+| [Установщик](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-Setup-1.3.27.exe) | 92,3 МБ | `1FFD6114387473DAA18855D3288B842929A2A3975C10B3996EF480BA1C177CD9` |
+| [Portable ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-1.3.27-win32-x64.zip) | 124,4 МБ | `414555400DFA1B578CC94114D692DED9587B91F0BC350EA294A7CF56FF745F03` |
+| [Установщик ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.27/LightVisualLauncher-Setup-1.3.27.zip) | 92,3 МБ | `CD1C97C3DE8AA02B342B35903EF36757AA4C9681C3085C007FC1124F9834C5DA` |
+| [Клиент 2.0.24](downloads/light-visual-1.21.11-2.0.24.jar) | 1,6 МБ | `0928CA543CE0463B88C8FA741A83D9E9C510BCA768C64B3D249B9C2A9A8C70BD` |
 
 Все суммы также лежат в [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
 
