@@ -15,13 +15,13 @@
 - **Modrinth** — каталог модов, ресурспаков и шейдеров с установкой в один клик.
 - **Сборка** — автоматическая установка Minecraft и Fabric, выбор версии и папок модов.
 
-## Загрузки 1.3.30
+## Загрузки 1.3.31
 
 | Файл | Размер | SHA256 |
 | --- | --- | --- |
-| [Установщик](https://github.com/light-visual/nimbus-site/releases/download/v1.3.30/LightVisualLauncher-Setup-1.3.30.exe) | 92,1 МБ | `5D545C0CD6260E708A58F6CA0CA3E4690093033CB601AADF1E31EA55C0435C66` |
-| [Portable ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.30/LightVisualLauncher-1.3.30-win32-x64.zip) | 124,2 МБ | `D87C00A4CF73DFE61C9AB2EDB748A325D0FBF4E19F55DBEB992A29C52B93EE96` |
-| [Установщик ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.30/LightVisualLauncher-Setup-1.3.30.zip) | 92,1 МБ | `10AFCE4022BD583F292F27D8D1276961EA6B1C384B2148E2AB6250E3AECBCAC6` |
+| [Установщик](https://github.com/light-visual/nimbus-site/releases/download/v1.3.31/LightVisualLauncher-Setup-1.3.31.exe) | 92,2 МБ | `F7890F9C2E729042F0D465E61316C82F9BA4C33D639B067D0F23DAA0DD718257` |
+| [Portable ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.31/LightVisualLauncher-1.3.31-win32-x64.zip) | 124,2 МБ | `E178B32724605A00CF1ECFC3E95CB4059DF7281E76D27D98096B4B7EC5F0F6B2` |
+| [Установщик ZIP](https://github.com/light-visual/nimbus-site/releases/download/v1.3.31/LightVisualLauncher-Setup-1.3.31.zip) | 92,2 МБ | `6415B4C4588CFA4F56DBA25CC75E02CC1B9A609260D8711F1C520CC4AA691875` |
 | [Клиент 2.0.26](downloads/light-visual-1.21.11-2.0.26.jar) | 1,4 МБ | `3F5AD31344B5DEF24CE6828BD538443DB7B5C24E03C2C95196FCD75F8919A9F3` |
 
 Все суммы также лежат в [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt).
